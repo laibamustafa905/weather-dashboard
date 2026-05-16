@@ -1,0 +1,127 @@
+body {
+    font-family: Arial, sans-serif;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0;
+
+    transition: background 0.5s ease;
+
+    background: linear-gradient(to right, #dfe9f3, #ffffff);
+}
+
+/* Weather Background Themes */
+
+body.sunny {
+    background: linear-gradient(to right, #f6d365, #fda085);
+}
+
+body.cloudy {
+    background: linear-gradient(to right, #bdc3c7, #2c3e50);
+}
+
+body.rainy {
+    background: linear-gradient(to right, #4b79a1, #283e51);
+}
+
+body.snowy {
+    background: linear-gradient(to right, #e6dada, #274046);
+}
+
+/* Main Container */
+
+.container {
+
+    background: rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(10px);
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    width: 320px;
+
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+
+    color: #333;
+}
+
+/* White text when weather theme activates */
+
+body.sunny .container,
+body.cloudy .container,
+body.rainy .container,
+body.snowy .container {
+    color: white;
+}
+
+/* Heading */
+
+h1 {
+    margin-bottom: 20px;
+
+    font-size: 42px;
+}
+
+/* Input */
+
+input {
+    width: 80%;
+
+    padding: 10px;
+
+    border-radius: 8px;
+
+    border: 1px solid gray;
+
+    margin-bottom: 15px;
+
+    font-size: 16px;
+}
+
+/* Button */
+
+button {
+
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background-color: #4facfe;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+
+    background-color: #0099ff;
+
+    transform: scale(1.05);
+}
+
+/* Weather Result */
+
+#weatherResult {
+    margin-top: 20px;
+}
+
+/* Weather Icon */
+
+#weatherResult img {
+    width: 100px;
+}
